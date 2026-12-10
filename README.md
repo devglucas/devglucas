@@ -10,7 +10,7 @@
 
 ### 👨‍💻 About Me
 
-I'm **Lucas Gonçalves dos Santos**, a **Data Engineer in training** and **Software Engineering** student at **PUC Minas**. I build data pipelines that move, clean, and model data so it can be trusted, and I bring software engineering practices (testing, CI, version control, clean code) to data work.
+I'm **Lucas Gonçalves dos Santos**, a **Data Engineer** and **Software Engineering** student at **PUC Minas**. I build data pipelines that move, clean, and model data so it can be trusted, and I bring software engineering practices (testing, CI, version control, clean code) to data work.
 
 - 🔄 Building **batch ETL/ELT pipelines** with **Python**, **SQL**, **Spark**, and **dbt**
 - 🧱 Modeling data with **medallion architecture** (bronze → silver → gold), **star schemas**, and **SCD Type 2**
